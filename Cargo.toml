@@ -1,0 +1,12 @@
+[package]
+name = "monolithic"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+description = "Experimental hybrid post-quantum UDP messaging and TCP tunneling prototype"
+license = "MIT"
+readme = "README.md"
+
+[[bin]]
+name = "monolithic"
+path = "monolithic.rs"

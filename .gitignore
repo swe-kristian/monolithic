@@ -1,0 +1,16 @@
+/target/
+/monolithic
+/monolithic_test
+
+# Generated identities and temporary key material
+*.key
+*.pub
+*.tmp
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible defect that is not a security vulnerability
+title: "bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include private keys, credentials, or sensitive traffic captures. Use the private reporting guidance in SECURITY.md for security vulnerabilities.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior and the behavior you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include a minimal reproduction using test data only.
+    validations:
+      required: true
+  - type: input
+    id: rust-version
+    attributes:
+      label: Rust version
+      placeholder: rustc --version
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, architecture, and relevant command (redact sensitive values).
